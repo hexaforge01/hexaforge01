@@ -1,66 +1,15 @@
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=hexaforge01"><img src="https://www.gitskins.com/api/section/hero?username=hexaforge01&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202517087%3Fu%3Df6507cfa608a2e58470b17db77142f1a6fa45b54%26v%3D4" alt="hexaforge01 hero visual" /></a>
-</p>
+# Ulugbek Umarov
 
-<p align="center"><b>Ulugbek Umarov</b> · Frontend or full-stack engineer<br/><sub>Building in public on GitHub.</sub></p>
+I study cybersecurity in Uzbekistan and build tools for the web. My [portfolio](https://hexaforge01.github.io/me/) brings together my freelance work and SAT Forge.
 
-<p align="center"><a href="https://github.com/hexaforge01">GitHub</a></p>
+## Web projects
 
-<details open>
-<summary><b>📌 Top projects</b></summary>
-<br/>
+| Project | What it does | Try it |
+| --- | --- | --- |
+| [Personal portfolio](https://github.com/hexaforge01/me) | Explore my work and put together a freelance project brief. | [Visit portfolio](https://hexaforge01.github.io/me/) |
+| [Hilal](https://github.com/hexaforge01/ramadan-calendar) | Look up saharlik and iftorlik times for twelve cities in Uzbekistan. | [Open calendar](https://hexaforge01.github.io/ramadan-calendar/) |
+| [Deathwatch](https://github.com/hexaforge01/exam-countdown) | A horror-themed countdown to the first exam on January 11, 2027, set to Tashkent time. | [Enter the exam hall](https://hexaforge01.github.io/exam-countdown/) |
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=hexaforge01&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202517087%3Fu%3Df6507cfa608a2e58470b17db77142f1a6fa45b54%26v%3D4" alt="hexaforge01 projects visual" />
-</p>
+## Deployment
 
-- [hexaforge01](https://github.com/hexaforge01/hexaforge01) · ★ 0
-- [cobalt-render-runtime](https://github.com/hexaforge01/cobalt-render-runtime) · ★ 0 — Generic container recipe for the official Cobalt image. Configuration is supplied through runtime en
-- [me](https://github.com/hexaforge01/me) · ★ 0
-- [Personal-Info](https://github.com/hexaforge01/Personal-Info) · ★ 0 — My portfolio 
-
-</details>
-
-<details>
-<summary><b>🧰 Stack</b></summary>
-<br/>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=hexaforge01&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202517087%3Fu%3Df6507cfa608a2e58470b17db77142f1a6fa45b54%26v%3D4" alt="hexaforge01 stack visual" />
-</p>
-
-</details>
-
-<details>
-<summary><b>📊 By the numbers</b></summary>
-<br/>
-
-<b>4</b> public repositories, <b>0</b> stars, <b>18</b> contributions in the last year, a longest streak of <b>2</b> days and <b>0</b> followers.
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=hexaforge01&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202517087%3Fu%3Df6507cfa608a2e58470b17db77142f1a6fa45b54%26v%3D4" alt="hexaforge01 stats visual" />
-</p>
-
-</details>
-
-<details>
-<summary><b>🟩 Activity</b></summary>
-<br/>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=hexaforge01&theme=neon" alt="hexaforge01 contribution activity" />
-</p>
-
-</details>
-
-<details>
-<summary><b>👋 Say hello</b></summary>
-<br/>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=hexaforge01&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F202517087%3Fu%3Df6507cfa608a2e58470b17db77142f1a6fa45b54%26v%3D4" alt="hexaforge01 social visual" />
-</p>
-
-</details>
-
-<p align="center"><sub>Ulugbek Umarov · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=hexaforge01">GitSkins</a></sub></p>
+[Cobalt on Render](https://github.com/hexaforge01/cobalt-render-runtime) packages the official Cobalt image for deployment with runtime environment variables.
